@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<person xmlns:xs="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="person.xsd">
+	<pname> Napolean </pname>
+	<age> 51 </age>
+	<height> 5.2 </height>
+	<dob> 1769-08-15 </dob>
+	<bot> 12:00:00 </bot>
+	<stillAlive> false </stillAlive>
+	<contact num = "123"/>
+</person>

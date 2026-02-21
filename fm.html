@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HTML Form Features Demo</title>
+</head>
+<body>
+
+<h2>HTML Form Demonstration</h2>
+
+<form action="#" method="post">
+
+    <!-- Fieldset and Legend -->
+    <fieldset>
+        <legend>Personal Information</legend>
+
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" minlength="6">
+
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age" min="1" max="120">
+
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob">
+    </fieldset>
+
+    <!-- Radio Buttons -->
+    <fieldset>
+        <legend>Gender</legend>
+        <input type="radio" id="male" name="gender" value="male" class="inline">
+        <label for="male" class="inline">Male</label><br>
+
+        <input type="radio" id="female" name="gender" value="female" class="inline">
+        <label for="female" class="inline">Female</label><br>
+
+        <input type="radio" id="other" name="gender" value="other" class="inline">
+        <label for="other" class="inline">Other</label>
+    </fieldset>
+
+    <!-- Checkboxes -->
+    <fieldset>
+        <legend>Skills</legend>
+        <input type="checkbox" id="html" name="skills" value="HTML" class="inline">
+        <label for="html" class="inline">HTML</label><br>
+
+        <input type="checkbox" id="css" name="skills" value="CSS" class="inline">
+        <label for="css" class="inline">CSS</label><br>
+
+        <input type="checkbox" id="js" name="skills" value="JavaScript" class="inline">
+        <label for="js" class="inline">JavaScript</label>
+    </fieldset>
+
+    <!-- Select and Datalist -->
+    <fieldset>
+        <legend>Preferences</legend>
+
+        <label for="country">Country:</label>
+        <select id="country" name="country">
+            <option value="">--Select--</option>
+            <option value="india">India</option>
+            <option value="usa">USA</option>
+            <option value="uk">UK</option>
+        </select>
+
+        <label for="browser">Favorite Browser:</label>
+        <input list="browsers" id="browser" name="browser">
+        <datalist id="browsers">
+            <option value="Chrome">
+            <option value="Firefox">
+            <option value="Edge">
+            <option value="Safari">
+        </datalist>
+    </fieldset>
+
+    <!-- Other Input Types -->
+    <fieldset>
+        <legend>Other Inputs</legend>
+
+        <label for="range">Experience Level:</label>
+        <input type="range" id="range" name="experience" min="0" max="10">
+
+        <label for="color">Favorite Color:</label>
+        <input type="color" id="color" name="color">
+
+        <label for="file">Upload Resume:</label>
+        <input type="file" id="file" name="resume">
+
+        <label for="comments">Comments:</label>
+        <textarea id="comments" name="comments" rows="4" placeholder="Write something..."></textarea>
+    </fieldset>
+
+    <!-- Buttons -->
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+
+</form>
+
+</body>
+</html>
